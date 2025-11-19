@@ -1,0 +1,36 @@
+{
+  "mappings": {
+    "properties": {
+      "id": { "type": "keyword" },
+      "user_id": { "type": "keyword" },
+      "name": { "type": "text", "analyzer": "standard" },
+      "bio": { "type": "text", "analyzer": "standard" },
+      "skills": { "type": "keyword" },
+      "education": { "type": "nested", "properties": { "institution": { "type": "text" }, "degree": { "type": "text" } } },
+      "contributions": { "type": "text" },
+      "location": { "type": "text", "fields": { "keyword": { "type": "keyword" } } },
+      "experience_years": { "type": "integer" },
+      "specializations": { "type": "keyword" },
+      "rating": { "type": "float" },
+      "total_sessions": { "type": "integer" },
+      "services": {
+        "type": "nested",
+        "properties": {
+          "id": { "type": "keyword" },
+          "type": { "type": "keyword" },
+          "price": { "type": "float" },
+          "description": { "type": "text" }
+        }
+      },
+      "availability": {
+        "type": "nested",
+        "properties": {
+          "start_time": { "type": "date", "format": "strict_date_optional_time||epoch_millis" },
+          "end_time": { "type": "date", "format": "strict_date_optional_time||epoch_millis" },
+          "is_booked": { "type": "boolean" }
+        }
+      },
+      "updated_at": { "type": "date", "format": "strict_date_optional_time||epoch_millis" }
+    }
+  }
+}

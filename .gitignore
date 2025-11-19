@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+app/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Migrations
+migrations/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.idea/
+
+# Logs
+*.log
+
+# Docker
+*.pid
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test output
+htmlcov/
+.coverage
+.cache/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+build/
+
+
+# some html files
+googleauthtestchecking.html
+testgingdesignschema

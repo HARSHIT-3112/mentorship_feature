@@ -1,0 +1,82 @@
+[
+  {
+    "model": "User",
+    "fields": {
+      "email": "admin@example.com",
+      "username": "admin",
+      "name": "Admin User",
+      "hashed_password": "hashed_admin_password_here",
+      "role": "ADMIN",
+      "is_verified": true,
+      "bio": "Administrator of the system.",
+      "location": "Global",
+      "is_profile_complete": true
+    }
+  },
+  {
+    "model": "User",
+    "fields": {
+      "email": "mentor@example.com",
+      "username": "mentor_john",
+      "name": "John Mentor",
+      "hashed_password": "hashed_mentor_password_here",
+      "role": "CREATOR",
+      "bio": "Passionate about teaching and mentoring.",
+      "creator_profession": "Software Engineer",
+      "creator_category": "Web Development",
+      "creator_experience_years": 5,
+      "is_profile_complete": true
+    }
+  },
+  {
+    "model": "User",
+    "fields": {
+      "email": "student@example.com",
+      "username": "student_amy",
+      "name": "Amy Student",
+      "hashed_password": "hashed_student_password_here",
+      "role": "USER",
+      "bio": "Learning new skills every day.",
+      "is_profile_complete": true
+    }
+  },
+  {
+    "model": "Mentor",
+    "fields": {
+      "user_email": "mentor@example.com",
+      "bio": "Experienced full-stack developer.",
+      "skills": ["Python", "Django", "JavaScript"],
+      "experience_years": 7,
+      "portfolio_urls": ["https://portfolio.johnmentor.dev"],
+      "location": "Istanbul"
+    }
+  },
+  {
+    "model": "Student",
+    "fields": {
+      "user_email": "student@example.com"
+    }
+  },
+  {
+    "model": "MentorService",
+    "fields": {
+      "mentor_email": "mentor@example.com",
+      "service_type": "SHORT_TERM",
+      "price": 120,
+      "description": "One-hour consultation on web development."
+    }
+  },
+  {
+    "model": "Booking",
+    "fields": {
+      "mentor_email": "mentor@example.com",
+      "student_email": "student@example.com",
+      "slot_start": "2025-10-20T10:00:00Z",
+      "slot_end": "2025-10-20T11:00:00Z",
+      "duration_minutes": 60,
+      "status": "CONFIRMED",
+      "notes": "Discuss career advice and coding portfolio.",
+      "goals_text": "Improve coding interview skills."
+    }
+  }
+]
